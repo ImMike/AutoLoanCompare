@@ -1,0 +1,1 @@
+Lets make an easy webapp that does a car loan payment schedule comparision, include trade in value, APR rates, downpayments, possible incentives on purchase, and customize loan length in the average options available.
